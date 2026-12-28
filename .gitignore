@@ -1,0 +1,7 @@
+target/
+nbproject/private/
+*.class
+university-se.bin
+university-se.bin.tmp
+
+university-se.bin.bak
